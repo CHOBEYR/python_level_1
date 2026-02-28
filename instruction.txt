@@ -1,0 +1,16 @@
+
+Install UV
+install python with UV
+
+uv python install (default)
+uv  python install 3.13
+
+uv python pin 3.14
+
+
+#command  to create environment  variable
+
+uv venv
+
+#.py (python  script)
+#.ipynb (interractive python notebook) experiment  purpose
